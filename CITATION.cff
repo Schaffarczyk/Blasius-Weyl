@@ -26,7 +26,7 @@ version: 2.2.1
 doi: 10.5281/zenodo.24333373
 date-released: 2026-11-19
 license: Apache-2.0
-repository-code: "https://github.com/Schaffarczyk/LEAN"
+repository-code: "https://github.com/Schaffarczyk/Blasius-Weyl"
 keywords:
   - Lean 4
   - Mathlib

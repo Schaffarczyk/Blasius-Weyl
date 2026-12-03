@@ -1,4 +1,4 @@
-# LEAN
+# Blasius-Weyl
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24333373.svg)](https://doi.org/10.5281/zenodo.24333373)
 
